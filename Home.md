@@ -26,3 +26,11 @@ As of now it can :
 
 Future Plans  : 
 
+* Live DB editing
+* Live config editing
+* Email when server goes offline
+* Built in patching server (uploads to https://patchy.smartclashcoc.com/)
+* Live statistics of Ram usage and players
+* Live console image (transfers in bit files)
+
+If you have any plans, suggestion, Bugs, create a ***New issue, or make a Pull Request***
